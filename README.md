@@ -13,7 +13,7 @@ Gosto de transformar ideias em interfaces simples, responsivas e fáceis de usar
 
 ## 🚀 Projeto em destaque
 
-### [Clima](https://github.com/jjnetoo/Clima)
+### [Breeze](https://github.com/jjnetoo/Clima)
 
 Aplicação de meteorologia feita com TypeScript.
 
