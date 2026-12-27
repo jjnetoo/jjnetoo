@@ -1,6 +1,6 @@
 # Olá, eu sou o SEU_NOME 👋
 
-Desenvolvedor de software focado em **front-end** com TypeScript e React.
+Desenvolvedor de software iniciante.
 Gosto de transformar ideias em interfaces simples, responsivas e fáceis de usar.
 
 - 🔭 Construindo: um site para a conta de TikTok "os dois lados da moeda"
