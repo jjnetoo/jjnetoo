@@ -1,4 +1,4 @@
-# Olá, eu sou o SEU_NOME 👋
+# Olá, eu sou Jad Neto 👋
 
 Desenvolvedor de software iniciante.
 Gosto de transformar ideias em interfaces simples, responsivas e fáceis de usar.
