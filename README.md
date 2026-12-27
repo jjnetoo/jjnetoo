@@ -3,7 +3,7 @@
 Desenvolvedor de software iniciante.
 Gosto de transformar ideias em interfaces simples, responsivas e fáceis de usar.
 
-- 🔭 Construindo: um site para a conta de TikTok "os dois lados da moeda"
+
 - 🌱 Estudando: TypeScript e React
 - 💼 Aberto a oportunidades como desenvolvedor júnior
 
